@@ -1,0 +1,24 @@
+class IronBoxExecutor {
+
+    public static void main(String[] args) {
+
+        IronBox.turnOn();
+        System.out.println("Please turn on the Iron Box");
+
+        IronBox.increaseHeat();
+        IronBox.increaseHeat();
+        IronBox.increaseHeat();
+        IronBox.increaseHeat();
+        IronBox.increaseHeat();
+        IronBox.increaseHeat();
+        IronBox.increaseHeat();
+        IronBox.increaseHeat();
+        IronBox.increaseHeat();
+
+        System.out.println("Increasing Heat : " + IronBox.currentHeat);
+
+        IronBox.decreaseHeat();
+        System.out.println("Decreasing Heat : " + IronBox.currentHeat);
+
+    }
+}
